@@ -55,3 +55,21 @@ body{margin:0;padding:0; background:#FFF; overflow-x:hidden; -webkit-font-smooth
     font-size: 20px;
   }
 }
+
+#bloc-6 .research-page-title {
+  font-size: 32px;
+}
+
+#bloc-6 .research-publications-title {
+  font-size: 28px;
+}
+
+@media (max-width: 767px) {
+  #bloc-6 .research-page-title {
+    font-size: 28px;
+  }
+
+  #bloc-6 .research-publications-title {
+    font-size: 25px;
+  }
+}
